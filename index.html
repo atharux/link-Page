@@ -1373,6 +1373,14 @@ body.brutalist .contact-link:hover {
 }
 
 .contact-arrow { color: var(--text-dim); }
+
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 12px;
+}
+#apps { padding-left: 2rem; padding-right: 2rem; }
+.apps-grid strong { color: var(--text); font-size: 14px; }
 body.brutalist .contact-arrow { color: #ff0000; }
 
 /* ═══════════════════════════════════════════════
@@ -1516,6 +1524,7 @@ body.brutalist .nf-dot.active { background: #000; }
     <li><a href="#home">About</a></li>
     <li><a href="lab.html" style="color:var(--teal);">Lab ↗</a></li>
     <li><a href="https://hire.atharux.com/?cv">CV</a></li>
+    <li><a href="#apps">Apps</a></li>
     <li><a href="#contact">Contact</a></li>
     <li><a href="https://hire.atharux.com" style="padding:6px 14px;border:1px solid var(--teal);border-radius:8px;color:var(--teal);font-weight:700;">Hire me →</a></li>
   </ul>
@@ -1532,6 +1541,7 @@ body.brutalist .nf-dot.active { background: #000; }
   <a href="#home"    onclick="closeDrawer()">About</a>
   <a href="lab.html" style="color:var(--teal);">Lab ↗</a>
   <a href="https://hire.atharux.com/?cv">CV</a>
+  <a href="#apps"    onclick="closeDrawer()">Apps</a>
   <a href="#contact" onclick="closeDrawer()">Contact</a>
   <a href="https://hire.atharux.com" style="color:var(--teal);font-weight:700;">Hire me →</a>
 </div>
@@ -1630,6 +1640,33 @@ body.brutalist .nf-dot.active { background: #000; }
       <span class="clabel" data-job="startup-nda">Stealth</span>
       <span class="clabel" data-job="rising-tide">Rising Tide</span>
     </div>
+  </div>
+</section>
+<!-- ═══ APPS ═══ -->
+<section class="section container fade-up" id="apps">
+  <div class="section-label">App Store</div>
+  <h2 class="section-title">Apps</h2>
+  <div class="apps-grid">
+    <a href="https://apps.apple.com/app/id6837365697" class="contact-link" target="_blank" rel="noopener noreferrer">
+      <span><strong>Volvelle</strong><br>A paper time wheel for meetings across cities.<br>iPhone App Store</span>
+      <span class="contact-arrow">→</span>
+    </a>
+    <a href="https://apps.apple.com/app/id6838921912" class="contact-link" target="_blank" rel="noopener noreferrer">
+      <span><strong>Mondrad</strong><br>Moon phases, festivals, and moon lore.<br>iPhone App Store</span>
+      <span class="contact-arrow">→</span>
+    </a>
+    <a href="https://apps.apple.com/app/id6837428061" class="contact-link" target="_blank" rel="noopener noreferrer">
+      <span><strong>Nocturnal: Sun &amp; Moon</strong><br>Tonight’s sun and moon from where you stand.<br>iPhone App Store</span>
+      <span class="contact-arrow">→</span>
+    </a>
+    <a href="https://apps.apple.com/app/id6837369831" class="contact-link" target="_blank" rel="noopener noreferrer">
+      <span><strong>Pflänzchen</strong><br>A plant that grows when you drink water.<br>iPhone App Store</span>
+      <span class="contact-arrow">→</span>
+    </a>
+    <a href="https://apps.apple.com/de/app/id6840620406" class="contact-link" target="_blank" rel="noopener noreferrer">
+      <span><strong>Rechnungskatze</strong><br>Invoices for Kleinunternehmer in Germany.<br>Mac App Store</span>
+      <span class="contact-arrow">→</span>
+    </a>
   </div>
 </section>
 <!-- ═══ CONTACT ═══ -->
